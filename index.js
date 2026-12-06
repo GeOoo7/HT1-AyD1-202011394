@@ -6,7 +6,7 @@ const PORT = 3000;
 app.get('/api/favorito', (req, res) => {
   res.json({
     nombre: 'Marvin Geobani Pretzantzín Rosalío',
-    cancionFavorita: 'Cuando sea grande - Cuarteto de Nos'
+    albumFavorito: 'Rebel Diamonds - The Killers'
   });
 });
 
