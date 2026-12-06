@@ -1,0 +1,23 @@
+{
+  "name": "ht1-ayd1-202011394",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GeOoo7/HT1-AyD1-202011394.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/GeOoo7/HT1-AyD1-202011394/issues"
+  },
+  "homepage": "https://github.com/GeOoo7/HT1-AyD1-202011394#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
